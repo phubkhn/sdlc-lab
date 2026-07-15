@@ -1,0 +1,5 @@
+{"id":"timeout-budget","question":"What should an API timeout and retry budget check?","expected_terms":["timeout","retry"],"expected_sources":["api_timeout_policy.md"],"min_term_score":1.0,"top_k":3}
+{"id":"idempotency-retry","question":"Why does a side-effecting operation need idempotency before retry?","expected_terms":["idempotency","retry"],"expected_sources":["api_timeout_policy.md"],"min_term_score":1.0,"top_k":3}
+{"id":"agent-approval","question":"When must an agent stop for human approval?","expected_terms":["approval","action"],"expected_sources":["agent_safety_policy.md"],"min_term_score":1.0,"top_k":3}
+{"id":"rag-source","question":"What metadata should a RAG source register keep?","expected_terms":["version","acl"],"expected_sources":["rag_playbook.md"],"min_term_score":1.0,"top_k":3}
+{"id":"eval-before-rollout","question":"Why should an evaluation scorecard be used before AI rollout?","expected_terms":["evaluation","rollout"],"expected_sources":["ai_sdlc_playbook.md"],"min_term_score":0.5,"top_k":3}

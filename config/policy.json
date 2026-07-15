@@ -1,0 +1,14 @@
+{
+  "max_steps": 5,
+  "max_task_chars": 4000,
+  "allowed_tools": [
+    "search_knowledge",
+    "review_timeout",
+    "publish_change"
+  ],
+  "approval_required_tools": [
+    "publish_change"
+  ],
+  "lab_approval_token": "LAB-APPROVE"
+}
+
